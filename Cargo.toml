@@ -16,7 +16,7 @@ name = "layout"
 test = false
 bench = false
 
-[workspace]
+#[workspace]
 members = ["layout"]
 
 [dependencies]
